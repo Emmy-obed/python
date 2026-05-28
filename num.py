@@ -1,6 +1,6 @@
 #!/usr/bin/python3
 num1 = 500
-num2 = 100
+num2 = 1000
 result =(num1 + num2)//2
 print(result)
 
